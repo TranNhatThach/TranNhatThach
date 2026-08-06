@@ -21,35 +21,6 @@
 
 ---
 
-## Featured Projects
-
-### 1. **Autonomous Reasoning Framework**
-*Multi-step planning and execution for complex tasks*
-
-**Stack:** Python, PyTorch, CUDA | **Status:** Active Research
-
-[Repository](https://github.com/TranNhatThach) · [Paper](#) · [Demo](#)
-
----
-
-### 2. **Multimodal Document Understanding**
-*Vision-language models for structured data extraction*
-
-**Stack:** Transformers, ONNX, FastAPI | **Status:** Production
-
-[Repository](https://github.com/TranNhatThach) · [Blog Post](#)
-
----
-
-### 3. **Distributed Training Pipeline**
-*Efficient scaling for large-scale model training*
-
-**Stack:** PyTorch Distributed, Ray, Kubernetes | **Status:** Open Source
-
-[Repository](https://github.com/TranNhatThach) · [Docs](#)
-
----
-
 ## Research Interests
 
 - Large language models and reasoning
@@ -58,45 +29,6 @@
 - Vision-language understanding
 - Efficient inference and model optimization
 - Embodied AI and robotics
-
----
-
-## Publications
-
-*Upcoming publications in top-tier venues (ICLR, NeurIPS, CVPR).*
-
-| Year | Title | Venue | Status |
-|------|-------|-------|--------|
-| 2025 | Efficient Multi-Agent Planning | NeurIPS | In Review |
-| 2026 | Vision-Language Alignment at Scale | ICLR | Planned |
-
----
-
-## Writing & Blog
-
-Recent technical articles on AI systems, research, and engineering:
-
-- [Building Production-Ready LLM Systems](#)
-- [Distributed Training Best Practices](#)
-- [Multi-Agent Coordination Patterns](#)
-
----
-
-## Experience Timeline
-
-```
-2022  └─ Started exploring machine learning
-        ↓
-2023  └─ Deep learning specialization
-        ↓
-2024  └─ Research in autonomous systems
-        ↓
-2025  └─ Production ML systems
-        ↓
-2026  └─ Advanced research & publications
-        ↓
-Future └─ Founding AI research lab
-```
 
 ---
 
@@ -120,7 +52,6 @@ Future └─ Founding AI research lab
 ### Databases & Infrastructure
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-336791?style=flat-square&logo=postgresql)
 ![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=flat-square&logo=redis)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-Production-326CE5?style=flat-square&logo=kubernetes)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-Multi%20Services-FF9900?style=flat-square&logo=amazonaws)
@@ -174,9 +105,8 @@ Active contributor to:
 
 ## Get In Touch
 
-- 📧 Email: [hello@example.com](#)
-- 💼 LinkedIn: [linkedin.com/in/trannathaach](#)
-- 🐦 Twitter: [@handle](#)
+- 📧 Email: [tranthach1062006@gmail.com](#)
+- 💼 LinkedIn: [www.linkedin.
 - 📝 Research: [Google Scholar](#)
 - 🌐 Portfolio: [personal-site.com](#)
 
