@@ -111,6 +111,7 @@ Active contributor to:
 - 💼 LinkedIn: [www.linkedin.
 - 📝 Research: [Google Scholar](#)
 - 🌐 Portfolio: [personal-site.com](#)
+-    Huggingface: [https://huggingface.co/vanitas106](#)
 
 ---
 
