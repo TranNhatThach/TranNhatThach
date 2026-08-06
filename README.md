@@ -36,6 +36,7 @@
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3.11-3776ab?style=flat-square&logo=python)
+![Java](https://img.shields.io/badge/Java-17-orange?style=flat-square&logo=java)
 ![C++](https://img.shields.io/badge/C++-17-00599c?style=flat-square&logo=cplusplus)
 ![CUDA](https://img.shields.io/badge/CUDA-12-76B900?style=flat-square&logo=nvidia)
 
@@ -48,6 +49,7 @@
 ![GPT](https://img.shields.io/badge/GPT--4-Integrated-gray?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-Agent%20Framework-blue?style=flat-square)
 ![Anthropic](https://img.shields.io/badge/Anthropic%20Claude-Integration-gray?style=flat-square)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-2.0-4285F4?style=flat-square&logo=google)
 
 ### Databases & Infrastructure
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14-336791?style=flat-square&logo=postgresql)
